@@ -110,6 +110,7 @@ Agent Skill 是一类可复用的能力包，通常由指令、示例、脚本�
 | [LlamaIndex Workflows](https://developers.llamaindex.ai/python/llamaagents/workflows/) | General Agent Skills | Workflow Framework | 值得关注 | `workflow`, `rag`, `tool-use`, `orchestration` |
 | [Microsoft AutoGen](https://github.com/microsoft/autogen) | General Agent Skills | Workflow Framework | 值得关注 | `multi-agent`, `workflow`, `tool-use`, `orchestration` |
 | [OpenAI Cookbook](https://developers.openai.com/cookbook) | OpenAI / General Agent Skills | Recipe Collection | 推荐 | `cookbook`, `examples`, `tool-use`, `structured-outputs` |
+| [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) | Claude Code / Codex | Skill Collection | 实验性 | `social-media`, `research`, `comments`, `creators`, `transcripts` |
 
 ## Writing & Content Skills
 
@@ -137,6 +138,7 @@ Agent Skill 是一类可复用的能力包，通常由指令、示例、脚本�
 | [Microsoft Prompt Flow](https://github.com/microsoft/promptflow) | Azure / General Agent Skills | Workflow Tool | 值得关注 | `workflow`, `evaluation`, `prompt-engineering`, `llmops` |
 | [Model Context Protocol Servers](https://github.com/modelcontextprotocol/servers) | MCP / General Agent Skills | MCP Recipe | 推荐 | `mcp`, `servers`, `reference-implementation`, `tools` |
 | [OpenAI Cookbook](https://developers.openai.com/cookbook) | OpenAI / General Agent Skills | Recipe Collection | 推荐 | `cookbook`, `examples`, `tool-use`, `structured-outputs` |
+| [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) | Claude Code / Codex | Skill Collection | 实验性 | `social-media`, `research`, `comments`, `creators`, `transcripts` |
 
 ## Browser Automation
 
@@ -292,6 +294,7 @@ Prompt Injection 防护、权限控制、密钥处理、安全文件操作和人
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Public repository of Agent Skill examples, including document skills and patterns for technical, creative, and enterprise workflows. 为什么值得看：A real reference library for how complex skills structure SKILL.md, scripts, and supporting assets.
 - [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - Anthropic guidance for writing clear prompts, examples, XML-style structure, chain-of-thought alternatives, and prompt evaluation. 为什么值得看：Useful for converting broad task requests into durable instruction formats.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. 为什么值得看：Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
+- [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) - MIT workflows for bounded public social media comment, creator and competitor research; data operations require customer authorization and prepaid API balance. 为什么值得看：Requires scope and budget agreement, then preserves source links, sample boundaries and unavailable-data notes for research briefs.
 
 ### Codex
 
@@ -300,6 +303,7 @@ Prompt Injection 防护、权限控制、密钥处理、安全文件操作和人
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. 为什么值得看：Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 - [OpenAI Codex Agent Skills](https://developers.openai.com/codex/skills) - Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets. 为什么值得看：The clearest starting point for writing Codex-native skills that are discoverable, scoped, and reusable.
 - [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) - Codex documentation for configuring MCP servers and tool access. 为什么值得看：Shows how MCP fits into Codex workflows without inventing a custom integration layer.
+- [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) - MIT workflows for bounded public social media comment, creator and competitor research; data operations require customer authorization and prepaid API balance. 为什么值得看：Requires scope and budget agreement, then preserves source links, sample boundaries and unavailable-data notes for research briefs.
 
 ### Continue
 
