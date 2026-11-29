@@ -119,6 +119,7 @@ Skills for technical writing, scripts, release notes, translation, SEO briefs, a
 | [Anthropic Cookbook](https://github.com/anthropics/claude-cookbooks) | Claude / General Agent Skills | Recipe Collection | Recommended | `cookbook`, `claude`, `examples`, `tool-use` |
 | [Anthropic Skills Repository](https://github.com/anthropics/skills) | Claude / Claude Code | Skill Collection | Recommended | `examples`, `pdf`, `docx`, `xlsx`, `pptx`, `skill-patterns` |
 | [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | Claude / Claude Code / General Agent Skills | Prompt Pattern | Recommended | `claude`, `prompt-patterns`, `instructions`, `examples` |
+| [Writing Context](https://github.com/jacobdelljr/writing-context) | General Agent Skills | Agent Skill | Promising | `writing-style`, `personalization`, `context-engineering`, `academic-writing`, `professional-writing`, `markdown` |
 
 ## Data Analysis
 
@@ -341,6 +342,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Open-source tool for testing prompts, models, and agent workflows with assertions and regression suites. Why awesome: Practical for evaluating skill prompts, tool-use outputs, and safety behavior before publishing.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - SDK for integrating LLMs with plugins, planners, memory, and enterprise application workflows. Why awesome: A mature reference for packaging business capabilities as callable tools and workflows.
 - [Sweep AI](https://github.com/sweepai/sweep) - Open-source AI junior developer workflow for turning issues into code changes and pull requests. Why awesome: Useful pattern reference for issue triage, repo context gathering, and PR automation.
+- [Writing Context](https://github.com/jacobdelljr/writing-context) - An AI skill that uses authentic writing samples and personal preferences to adapt AI-assisted writing to an individual's writing style. Why awesome: Uses an extensible library of authentic writing samples, context-aware sample selection, cross-category style analysis, and comprehensive writing guidance without external dependencies.
 
 ### GitHub
 

@@ -121,6 +121,7 @@ Agent Skill 是一类可复用的能力包，通常由指令、示例、脚本�
 | [Anthropic Cookbook](https://github.com/anthropics/claude-cookbooks) | Claude / General Agent Skills | Recipe Collection | 推荐 | `cookbook`, `claude`, `examples`, `tool-use` |
 | [Anthropic Skills Repository](https://github.com/anthropics/skills) | Claude / Claude Code | Skill Collection | 推荐 | `examples`, `pdf`, `docx`, `xlsx`, `pptx`, `skill-patterns` |
 | [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | Claude / Claude Code / General Agent Skills | Prompt Pattern | 推荐 | `claude`, `prompt-patterns`, `instructions`, `examples` |
+| [Writing Context](https://github.com/jacobdelljr/writing-context) | General Agent Skills | Agent Skill | 值得关注 | `writing-style`, `personalization`, `context-engineering`, `academic-writing`, `professional-writing`, `markdown` |
 
 ## Data Analysis Skills
 
@@ -343,6 +344,7 @@ Prompt Injection 防护、权限控制、密钥处理、安全文件操作和人
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Open-source tool for testing prompts, models, and agent workflows with assertions and regression suites. 为什么值得看：Practical for evaluating skill prompts, tool-use outputs, and safety behavior before publishing.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - SDK for integrating LLMs with plugins, planners, memory, and enterprise application workflows. 为什么值得看：A mature reference for packaging business capabilities as callable tools and workflows.
 - [Sweep AI](https://github.com/sweepai/sweep) - Open-source AI junior developer workflow for turning issues into code changes and pull requests. 为什么值得看：Useful pattern reference for issue triage, repo context gathering, and PR automation.
+- [Writing Context](https://github.com/jacobdelljr/writing-context) - An AI skill that uses authentic writing samples and personal preferences to adapt AI-assisted writing to an individual's writing style. 为什么值得看：Uses an extensible library of authentic writing samples, context-aware sample selection, cross-category style analysis, and comprehensive writing guidance without external dependencies.
 
 ### GitHub
 
