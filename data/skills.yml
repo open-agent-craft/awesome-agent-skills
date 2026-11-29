@@ -788,3 +788,20 @@ skills:
     output: "Executed multi-agent workflow."
     tools: ["Python"]
     safety_notes: "Avoid role sprawl; enforce output validation and tool permissions."
+
+  - name: "Writing Context"
+    url: "https://github.com/jacobdelljr/writing-context"
+    description: "An AI skill that uses authentic writing samples and personal preferences to adapt AI-assisted writing to an individual's writing style."
+    platform: ["General Agent Skills"]
+    category: ["Writing & Content"]
+    tags: ["writing-style", "personalization", "context-engineering", "academic-writing", "professional-writing", "markdown"]
+    maturity: "promising"
+    license: "MIT / CC BY-SA 4.0"
+    maintained: true
+    install: "Download the repository, populate the sample directories, and install the skill following the README."
+    why_awesome: "Uses an extensible library of authentic writing samples, context-aware sample selection, cross-category style analysis, and comprehensive writing guidance without external dependencies."
+    type: "Agent Skill"
+    input: "A writing prompt, optional writing samples, and personal writing preferences."
+    output: "Drafted or revised content consistent with the user's writing style and task requirements."
+    tools: []
+    safety_notes: "Reads user-provided writing samples. Avoid confidential or sensitive information, retain private copies of samples, and review generated content for accuracy and compliance with applicable authorship requirements."
