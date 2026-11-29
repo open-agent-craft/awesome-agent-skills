@@ -788,3 +788,20 @@ skills:
     output: "Executed multi-agent workflow."
     tools: ["Python"]
     safety_notes: "Avoid role sprawl; enforce output validation and tool permissions."
+
+  - name: "SocialMediaScraper Skills"
+    url: "https://github.com/aistudio12/socialmediascraper-skills"
+    description: "MIT workflows for bounded public social media comment, creator and competitor research; data operations require customer authorization and prepaid API balance."
+    platform: ["Claude Code", "Codex"]
+    category: ["Research & Search", "Data Analysis"]
+    tags: ["social-media", "research", "comments", "creators", "transcripts"]
+    maturity: "experimental"
+    license: "MIT"
+    maintained: true
+    install: "npx skills add aistudio12/socialmediascraper-skills"
+    why_awesome: "Requires scope and budget agreement, then preserves source links, sample boundaries and unavailable-data notes for research briefs."
+    type: "Skill Collection"
+    input: "Research question, supported public sources, bounded sample, authorized budget and securely configured customer OAuth/API Key."
+    output: "Source-linked comment themes, creator shortlists or research briefs with sample limits."
+    tools: ["Claude Code", "Codex"]
+    safety_notes: "Installing17originalMIT instruction files is free. Data operations require customer OAuth/API Key and prepaid API balance, with operation-specific charges. Review network and local workspace permissions; optional REST examples use shell/curl. Only source/static checks performed; documented client targets are not independent runtime tests or security certification."
