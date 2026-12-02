@@ -154,6 +154,7 @@ Presentation, image, UI review, brand guide, poster, storyboard, and video workf
 |---|---|---|---|---|
 | [Anthropic Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) | Claude / Claude Code | Skill Format | Recommended | `claude`, `agent-skills`, `skill-format`, `code-execution` |
 | [Anthropic Skills Repository](https://github.com/anthropics/skills) | Claude / Claude Code | Skill Collection | Recommended | `examples`, `pdf`, `docx`, `xlsx`, `pptx`, `skill-patterns` |
+| [Kite Design Skill](https://github.com/kitedotnew/kite-agent-plugins) | Claude Code / Codex / Cursor | Skill + MCP | Experimental | `design`, `ui`, `mcp`, `canvas`, `figma-alternative` |
 
 ## Productivity
 
@@ -191,6 +192,7 @@ Model Context Protocol servers, SDKs, tool routing, function calling, and multi-
 | [CrewAI](https://github.com/crewAIInc/crewAI) | General Agent Skills | Workflow Framework | Promising | `multi-agent`, `roles`, `workflow`, `automation` |
 | [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) | GitHub Copilot / VS Code | Collection | Recommended | `copilot`, `awesome-list`, `custom-agents`, `instructions` |
 | [GitHub MCP Server Guide](https://github.blog/ai-and-ml/generative-ai/a-practical-guide-on-how-to-use-the-github-mcp-server/) | MCP / GitHub Copilot / VS Code | MCP Recipe | Recommended | `github`, `mcp`, `repository`, `access-control` |
+| [Kite Design Skill](https://github.com/kitedotnew/kite-agent-plugins) | Claude Code / Codex / Cursor | Skill + MCP | Experimental | `design`, `ui`, `mcp`, `canvas`, `figma-alternative` |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | General Agent Skills | Workflow Framework | Recommended | `agent-workflow`, `graph`, `state-machine`, `tool-routing` |
 | [LlamaIndex Workflows](https://developers.llamaindex.ai/python/llamaagents/workflows/) | General Agent Skills | Workflow Framework | Promising | `workflow`, `rag`, `tool-use`, `orchestration` |
 | [MCP For Beginners](https://github.com/microsoft/mcp-for-beginners/) | MCP | Curriculum | Promising | `mcp`, `workshop`, `learning`, `tools` |
@@ -289,12 +291,14 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 - [Anthropic Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) - Official Claude documentation for pre-built and custom Agent Skills across Claude products and the API. Why awesome: Explains the production model for skills, including document skills, custom uploads, and code-execution containers.
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Public repository of Agent Skill examples, including document skills and patterns for technical, creative, and enterprise workflows. Why awesome: A real reference library for how complex skills structure SKILL.md, scripts, and supporting assets.
 - [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - Anthropic guidance for writing clear prompts, examples, XML-style structure, chain-of-thought alternatives, and prompt evaluation. Why awesome: Useful for converting broad task requests into durable instruction formats.
+- [Kite Design Skill](https://github.com/kitedotnew/kite-agent-plugins) - Skill and plugin for Claude Code, Codex and Cursor that connects to Kite's hosted MCP server so the agent draws editable frames, text, components and auto layout on a shared design canvas. Why awesome: The agent produces real, editable design layers a team can keep working on, instead of screenshots or throwaway HTML; frames copy out as HTML, React or Tailwind.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 
 ### Codex
 
 - [AGENTS.md](https://agents.md/) - A simple open format for giving coding agents project context, setup commands, conventions, and operational constraints. Why awesome: The most portable project-instruction format for coding agents, easy to version and review.
 - [Codex AGENTS.md Guide](https://developers.openai.com/codex/guides/agents-md) - Official Codex guidance for instruction discovery, precedence, global AGENTS.md files, project files, and overrides. Why awesome: Useful when teams need predictable instruction layering across global and project scopes.
+- [Kite Design Skill](https://github.com/kitedotnew/kite-agent-plugins) - Skill and plugin for Claude Code, Codex and Cursor that connects to Kite's hosted MCP server so the agent draws editable frames, text, components and auto layout on a shared design canvas. Why awesome: The agent produces real, editable design layers a team can keep working on, instead of screenshots or throwaway HTML; frames copy out as HTML, React or Tailwind.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 - [OpenAI Codex Agent Skills](https://developers.openai.com/codex/skills) - Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets. Why awesome: The clearest starting point for writing Codex-native skills that are discoverable, scoped, and reusable.
 - [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) - Codex documentation for configuring MCP servers and tool access. Why awesome: Shows how MCP fits into Codex workflows without inventing a custom integration layer.
@@ -308,6 +312,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 - [AGENTS.md](https://agents.md/) - A simple open format for giving coding agents project context, setup commands, conventions, and operational constraints. Why awesome: The most portable project-instruction format for coding agents, easy to version and review.
 - [Awesome Cursor Rules](https://github.com/PatrickJS/awesome-cursorrules) - Community collection of Cursor rules for frameworks, languages, libraries, and project conventions. Why awesome: Useful as a pattern bank for writing project-aware Cursor rules instead of generic prompts.
 - [Cursor Rules](https://cursor.com/docs/rules) - Official Cursor documentation for project, team, user rules, and AGENTS.md support. Why awesome: Useful for making Cursor behave consistently inside large repos and framework-specific codebases.
+- [Kite Design Skill](https://github.com/kitedotnew/kite-agent-plugins) - Skill and plugin for Claude Code, Codex and Cursor that connects to Kite's hosted MCP server so the agent draws editable frames, text, components and auto layout on a shared design canvas. Why awesome: The agent produces real, editable design layers a team can keep working on, instead of screenshots or throwaway HTML; frames copy out as HTML, React or Tailwind.
 
 ### Gemini CLI
 

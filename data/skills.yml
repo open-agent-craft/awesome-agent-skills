@@ -788,3 +788,20 @@ skills:
     output: "Executed multi-agent workflow."
     tools: ["Python"]
     safety_notes: "Avoid role sprawl; enforce output validation and tool permissions."
+
+  - name: "Kite Design Skill"
+    url: "https://github.com/kitedotnew/kite-agent-plugins"
+    description: "Skill and plugin for Claude Code, Codex and Cursor that connects to Kite's hosted MCP server so the agent draws editable frames, text, components and auto layout on a shared design canvas."
+    platform: ["Claude Code", "Codex", "Cursor"]
+    category: ["Design & Media", "MCP & Tool Use"]
+    tags: ["design", "ui", "mcp", "canvas", "figma-alternative"]
+    maturity: "experimental"
+    license: "MIT"
+    maintained: true
+    install: "Install the Kite plugin from the repo for your agent, or add https://kite.new/api/mcp as a remote MCP server and sign in."
+    why_awesome: "The agent produces real, editable design layers a team can keep working on, instead of screenshots or throwaway HTML; frames copy out as HTML, React or Tailwind."
+    type: "Skill + MCP"
+    input: "Design requests, such as a screen or component description."
+    output: "Editable frames in a Kite file."
+    tools: ["Claude Code", "Codex", "Cursor"]
+    safety_notes: "Requires a Kite account; the agent can edit files it has access to, so scope it to the intended file."
