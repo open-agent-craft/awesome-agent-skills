@@ -1,4 +1,22 @@
 skills:
+  - name: "shre-skills"
+    url: "https://skills.shreyam1008.com.np/"
+    description: "Portable SKILL.md collection for web development, performance, caching, security, and GPU/WASM rendering."
+    platform: ["Codex", "General Agent Skills"]
+    category: ["AI Coding"]
+    tags: ["web-development", "performance", "typescript", "react"]
+    maturity: "experimental"
+    license: "MIT"
+    maintained: true
+    install: "npx skills add shreyam1008/shre-skills"
+    why_awesome: "Install just the React skill to profile a slow interaction, identify the components that render and compare timings after a change."
+    type: "Skill Collection"
+    input: "A web-development task and repository context."
+    output: "Task-specific implementation and verification guidance for a coding agent."
+    tools: ["Codex"]
+    safety_notes: "Review each skill before installation. Browser debugging requires access to the target session. Limit file, shell and browser permissions to the task."
+    featured: false
+
   - name: "OpenAI Codex Agent Skills"
     url: "https://developers.openai.com/codex/skills"
     description: "Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets."
