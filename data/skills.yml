@@ -9,12 +9,12 @@ skills:
     license: "MIT"
     maintained: true
     install: "npx skills add shreyam1008/shre-skills"
-    why_awesome: "Groups focused web-engineering workflows with pinned primary-source references and per-skill installation."
+    why_awesome: "Install just the React skill to profile a slow interaction, identify the components that render and compare timings after a change."
     type: "Skill Collection"
     input: "A web-development task and repository context."
     output: "Task-specific implementation and verification guidance for a coding agent."
     tools: ["Codex"]
-    safety_notes: "Review selected skills before installation; shell, file, and deployment actions require the host agent's normal permissions. No independent safety certification is claimed."
+    safety_notes: "Review each skill before installation. Browser debugging requires access to the target session. Limit file, shell and browser permissions to the task."
     featured: false
 
   - name: "OpenAI Codex Agent Skills"
