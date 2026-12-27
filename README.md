@@ -229,6 +229,7 @@ AGENTS.md, CLAUDE.md, GEMINI.md, Copilot instructions, Cursor rules, Windsurf ru
 | [GitHub Copilot Repository Instructions](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions) | GitHub Copilot | Instruction Guide | Recommended | `copilot`, `instructions`, `github`, `repository-standards` |
 | [Open Agent Skills Standard](https://agentskills.io/home) | Codex / Claude Code / General Agent Skills | Standard | Recommended | `standard`, `skill-format`, `portable-skills` |
 | [OpenAI Prompt Engineering Guide](https://developers.openai.com/api/docs/guides/prompt-engineering) | OpenAI / General Agent Skills | Prompt Pattern | Recommended | `prompt-patterns`, `instructions`, `decomposition`, `reliability` |
+| [SkillDNA](https://github.com/winzysss/skilldna) | Claude Code / Codex | Agent Skill | Experimental | `skill-authoring`, `feedback`, `project-conventions` |
 | [VS Code Copilot Custom Instructions](https://code.visualstudio.com/docs/agent-customization/custom-instructions) | GitHub Copilot / VS Code | Instruction Guide | Recommended | `vscode`, `copilot`, `instructions`, `prompt-files` |
 
 ## Evaluation & Testing
@@ -290,6 +291,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Public repository of Agent Skill examples, including document skills and patterns for technical, creative, and enterprise workflows. Why awesome: A real reference library for how complex skills structure SKILL.md, scripts, and supporting assets.
 - [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - Anthropic guidance for writing clear prompts, examples, XML-style structure, chain-of-thought alternatives, and prompt evaluation. Why awesome: Useful for converting broad task requests into durable instruction formats.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
+- [SkillDNA](https://github.com/winzysss/skilldna) - Turn a recurring instruction or a corrected mistake into a project skill draft with a trigger and an exception. Why awesome: A developer can preserve a game engine preference and add a camera regression check to the same procedure, while keeping one-off exceptions out.
 
 ### Codex
 
@@ -298,6 +300,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 - [OpenAI Codex Agent Skills](https://developers.openai.com/codex/skills) - Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets. Why awesome: The clearest starting point for writing Codex-native skills that are discoverable, scoped, and reusable.
 - [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) - Codex documentation for configuring MCP servers and tool access. Why awesome: Shows how MCP fits into Codex workflows without inventing a custom integration layer.
+- [SkillDNA](https://github.com/winzysss/skilldna) - Turn a recurring instruction or a corrected mistake into a project skill draft with a trigger and an exception. Why awesome: A developer can preserve a game engine preference and add a camera regression check to the same procedure, while keeping one-off exceptions out.
 
 ### Continue
 

@@ -788,3 +788,20 @@ skills:
     output: "Executed multi-agent workflow."
     tools: ["Python"]
     safety_notes: "Avoid role sprawl; enforce output validation and tool permissions."
+
+  - name: "SkillDNA"
+    url: "https://github.com/winzysss/skilldna"
+    description: "Turn a recurring instruction or a corrected mistake into a project skill draft with a trigger and an exception."
+    platform: ["Claude Code", "Codex"]
+    category: ["Agent Instructions"]
+    tags: ["skill-authoring", "feedback", "project-conventions"]
+    maturity: "experimental"
+    license: "MIT"
+    maintained: true
+    install: "npx skills add winzysss/skilldna --skill skilldna"
+    why_awesome: "A developer can preserve a game engine preference and add a camera regression check to the same procedure, while keeping one-off exceptions out."
+    type: "Agent Skill"
+    input: "A confirmed preference or a correction from the current conversation."
+    output: "A draft SKILL.md or a proposed change to an existing procedure."
+    tools: ["Claude Code", "Codex"]
+    safety_notes: "Review generated instructions before activation. Optional Node.js project hooks process submitted prompts and store qualifying text locally in plain text."
