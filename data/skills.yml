@@ -788,3 +788,21 @@ skills:
     output: "Executed multi-agent workflow."
     tools: ["Python"]
     safety_notes: "Avoid role sprawl; enforce output validation and tool permissions."
+
+  - name: "Advertised Salary Research"
+    url: "https://github.com/thejobsapi/skills/tree/main/skills/salary-research"
+    description: "Compare employer pay ranges by country, currency and pay period using a local Python helper."
+    platform: ["Codex", "Claude Code"]
+    category: ["Data Analysis"]
+    tags: ["salary", "job-postings", "python"]
+    maturity: "promising"
+    license: "MIT"
+    maintained: true
+    install: "Copy the salary-research folder into the agent's skills directory and run python3 scripts/pay.py < jobs.json from that folder."
+    why_awesome: "A floor like USD 22 per hour counts toward disclosure without pulling down the median upper bound."
+    type: "Skill"
+    input: "A JSON export of job ads with employer-supplied salary fields."
+    output: "Distinct and excluded counts, one-sided offers and median lower and upper bounds."
+    tools: []
+    safety_notes: "Local analysis needs no key. Use the public US sample for practice. Account searches use quota and require an environment key."
+    featured: false

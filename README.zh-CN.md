@@ -128,6 +128,7 @@ Agent Skill 是一类可复用的能力包，通常由指令、示例、脚本�
 
 | Skill | 平台 | 类型 | 成熟度 | 标签 |
 |---|---|---|---|---|
+| [Advertised Salary Research](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) | Codex / Claude Code | Skill | 值得关注 | `salary`, `job-postings`, `python` |
 | [Anthropic Skills Repository](https://github.com/anthropics/skills) | Claude / Claude Code | Skill Collection | 推荐 | `examples`, `pdf`, `docx`, `xlsx`, `pptx`, `skill-patterns` |
 | [DSPy](https://github.com/stanfordnlp/dspy) | General Agent Skills | Evaluation Framework | 推荐 | `optimization`, `evals`, `prompt-programming`, `pipelines` |
 | [LangGraph](https://github.com/langchain-ai/langgraph) | General Agent Skills | Workflow Framework | 推荐 | `agent-workflow`, `graph`, `state-machine`, `tool-routing` |
@@ -288,6 +289,7 @@ Prompt Injection 防护、权限控制、密钥处理、安全文件操作和人
 
 ### Claude Code
 
+- [Advertised Salary Research](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) - Compare employer pay ranges by country, currency and pay period using a local Python helper. 为什么值得看：A floor like USD 22 per hour counts toward disclosure without pulling down the median upper bound.
 - [Anthropic Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) - Official Claude documentation for pre-built and custom Agent Skills across Claude products and the API. 为什么值得看：Explains the production model for skills, including document skills, custom uploads, and code-execution containers.
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Public repository of Agent Skill examples, including document skills and patterns for technical, creative, and enterprise workflows. 为什么值得看：A real reference library for how complex skills structure SKILL.md, scripts, and supporting assets.
 - [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - Anthropic guidance for writing clear prompts, examples, XML-style structure, chain-of-thought alternatives, and prompt evaluation. 为什么值得看：Useful for converting broad task requests into durable instruction formats.
@@ -295,6 +297,7 @@ Prompt Injection 防护、权限控制、密钥处理、安全文件操作和人
 
 ### Codex
 
+- [Advertised Salary Research](https://github.com/thejobsapi/skills/tree/main/skills/salary-research) - Compare employer pay ranges by country, currency and pay period using a local Python helper. 为什么值得看：A floor like USD 22 per hour counts toward disclosure without pulling down the median upper bound.
 - [AGENTS.md](https://agents.md/) - A simple open format for giving coding agents project context, setup commands, conventions, and operational constraints. 为什么值得看：The most portable project-instruction format for coding agents, easy to version and review.
 - [Codex AGENTS.md Guide](https://developers.openai.com/codex/guides/agents-md) - Official Codex guidance for instruction discovery, precedence, global AGENTS.md files, project files, and overrides. 为什么值得看：Useful when teams need predictable instruction layering across global and project scopes.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. 为什么值得看：Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
