@@ -95,6 +95,7 @@ Skills and workflows for code review, bug fixing, refactoring, tests, docs, migr
 | [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) | Codex / MCP | Tool Guide | Recommended | `codex`, `mcp`, `tool-use`, `configuration` |
 | [Sweep AI](https://github.com/sweepai/sweep) | GitHub / General Agent Skills | Workflow Recipe | Promising | `issue-to-pr`, `coding-agent`, `github`, `automation` |
 | [VS Code Copilot Custom Instructions](https://code.visualstudio.com/docs/agent-customization/custom-instructions) | GitHub Copilot / VS Code | Instruction Guide | Recommended | `vscode`, `copilot`, `instructions`, `prompt-files` |
+| [wufei-png skills](https://github.com/wufei-png/skills) | Codex / Claude Code | Skill Collection | Promising | `code-review`, `refactoring`, `decision-making`, `session-recovery` |
 
 ## Research & Search
 
@@ -163,6 +164,7 @@ Calendar, email, task, note, meeting, and knowledge workflow recipes for agents.
 |---|---|---|---|---|
 | [CrewAI](https://github.com/crewAIInc/crewAI) | General Agent Skills | Workflow Framework | Promising | `multi-agent`, `roles`, `workflow`, `automation` |
 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | General Agent Skills / Azure | Workflow Framework | Recommended | `plugins`, `planner`, `enterprise`, `tool-use` |
+| [wufei-png skills](https://github.com/wufei-png/skills) | Codex / Claude Code | Skill Collection | Promising | `code-review`, `refactoring`, `decision-making`, `session-recovery` |
 
 ## DevOps
 
@@ -290,6 +292,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Public repository of Agent Skill examples, including document skills and patterns for technical, creative, and enterprise workflows. Why awesome: A real reference library for how complex skills structure SKILL.md, scripts, and supporting assets.
 - [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - Anthropic guidance for writing clear prompts, examples, XML-style structure, chain-of-thought alternatives, and prompt evaluation. Why awesome: Useful for converting broad task requests into durable instruction formats.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
+- [wufei-png skills](https://github.com/wufei-png/skills) - Composable agent skills for design tradeoffs, code review, change simplification, and local session recovery. Why awesome: Includes scoped workflows for preserving behavior while simplifying code, documentation, and tests.
 
 ### Codex
 
@@ -298,6 +301,7 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 - [OpenAI Codex Agent Skills](https://developers.openai.com/codex/skills) - Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets. Why awesome: The clearest starting point for writing Codex-native skills that are discoverable, scoped, and reusable.
 - [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) - Codex documentation for configuring MCP servers and tool access. Why awesome: Shows how MCP fits into Codex workflows without inventing a custom integration layer.
+- [wufei-png skills](https://github.com/wufei-png/skills) - Composable agent skills for design tradeoffs, code review, change simplification, and local session recovery. Why awesome: Includes scoped workflows for preserving behavior while simplifying code, documentation, and tests.
 
 ### Continue
 
