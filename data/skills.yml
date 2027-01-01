@@ -788,3 +788,37 @@ skills:
     output: "Executed multi-agent workflow."
     tools: ["Python"]
     safety_notes: "Avoid role sprawl; enforce output validation and tool permissions."
+
+  - name: "FormPine"
+    url: "https://github.com/qiayanai/formpine"
+    description: "Draft and validate a form, then publish a reviewed revision and retrieve its QR code or embed."
+    platform: ["Codex", "Claude Code"]
+    category: ["Productivity"]
+    tags: ["forms", "surveys", "qr-code"]
+    maturity: "experimental"
+    license: "MIT-0"
+    maintained: true
+    install: "npx skills add qiayanai/formpine"
+    why_awesome: "A local preview lets the owner review questions without collecting real responses."
+    type: "Skill"
+    input: "Field definitions and consent wording."
+    output: "Validated draft, optional public link and embed."
+    tools: ["Node.js"]
+    safety_notes: "Use local examples first. OAuth enables account actions. Confirm the revision and audience before public release."
+
+  - name: "ChatPine"
+    url: "https://github.com/qiayanai/chatpine"
+    description: "Build a support knowledge base from reviewed documents and test answers before installing a widget."
+    platform: ["Codex", "Claude Code"]
+    category: ["Productivity"]
+    tags: ["customer-support", "faq", "widget"]
+    maturity: "experimental"
+    license: "MIT-0"
+    maintained: true
+    install: "npx skills add qiayanai/chatpine"
+    why_awesome: "Checks both answer quality and widget installation in one workflow."
+    type: "Skill"
+    input: "Approved FAQ entries and target site."
+    output: "Tested answers and a site-specific chat snippet."
+    tools: ["Node.js"]
+    safety_notes: "Use public material only. Verify the OAuth account and target site before changes. Confirm deletion and publication."
