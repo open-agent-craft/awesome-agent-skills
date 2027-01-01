@@ -294,7 +294,7 @@ Prompt Injection 防护、权限控制、密钥处理、安全文件操作和人
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Public repository of Agent Skill examples, including document skills and patterns for technical, creative, and enterprise workflows. 为什么值得看：A real reference library for how complex skills structure SKILL.md, scripts, and supporting assets.
 - [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - Anthropic guidance for writing clear prompts, examples, XML-style structure, chain-of-thought alternatives, and prompt evaluation. 为什么值得看：Useful for converting broad task requests into durable instruction formats.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. 为什么值得看：Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
-- [wufei-png skills](https://github.com/wufei-png/skills) - Composable agent skills for design tradeoffs, code review, change simplification, and local session recovery. 为什么值得看：Includes scoped workflows for preserving behavior while simplifying code, documentation, and tests.
+- [wufei-png skills](https://github.com/wufei-png/skills) - Composable skills for design decisions, code review, Git workflows, and change cleanup, including Codex-specific session recovery. 为什么值得看：Combines focused code, documentation, and test cleanup skills, with guidance on preserving behavior and essential coverage.
 
 ### Codex
 
@@ -303,7 +303,7 @@ Prompt Injection 防护、权限控制、密钥处理、安全文件操作和人
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. 为什么值得看：Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 - [OpenAI Codex Agent Skills](https://developers.openai.com/codex/skills) - Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets. 为什么值得看：The clearest starting point for writing Codex-native skills that are discoverable, scoped, and reusable.
 - [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) - Codex documentation for configuring MCP servers and tool access. 为什么值得看：Shows how MCP fits into Codex workflows without inventing a custom integration layer.
-- [wufei-png skills](https://github.com/wufei-png/skills) - Composable agent skills for design tradeoffs, code review, change simplification, and local session recovery. 为什么值得看：Includes scoped workflows for preserving behavior while simplifying code, documentation, and tests.
+- [wufei-png skills](https://github.com/wufei-png/skills) - Composable skills for design decisions, code review, Git workflows, and change cleanup, including Codex-specific session recovery. 为什么值得看：Combines focused code, documentation, and test cleanup skills, with guidance on preserving behavior and essential coverage.
 
 ### Continue
 

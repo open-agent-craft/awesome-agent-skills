@@ -1,7 +1,7 @@
 skills:
   - name: "wufei-png skills"
     url: "https://github.com/wufei-png/skills"
-    description: "Composable agent skills for design tradeoffs, code review, change simplification, and local session recovery."
+    description: "Composable skills for design decisions, code review, Git workflows, and change cleanup, including Codex-specific session recovery."
     platform: ["Codex", "Claude Code"]
     category: ["AI Coding", "Productivity"]
     tags: ["code-review", "refactoring", "decision-making", "session-recovery"]
@@ -9,12 +9,12 @@ skills:
     license: "MIT"
     maintained: true
     install: "npx skills@latest add wufei-png/skills"
-    why_awesome: "Includes scoped workflows for preserving behavior while simplifying code, documentation, and tests."
+    why_awesome: "Combines focused code, documentation, and test cleanup skills, with guidance on preserving behavior and essential coverage."
     type: "Skill Collection"
-    input: "A decision, code change, or local session recovery task."
-    output: "A clarified decision, reviewed change, or session recovery guidance."
+    input: "A design decision, code change, Git workflow, or Codex session recovery task."
+    output: "Design guidance, reviewed or simplified changes, Git commits, or Codex session recovery guidance."
     tools: ["Codex", "Claude Code"]
-    safety_notes: "Review each skill and its permissions; some workflows modify files or use host-specific tools and companion skills."
+    safety_notes: "Review each skill and its permissions; availability varies by host. Some workflows modify files, create commits, or require companion skills and host-specific tools."
     featured: false
 
   - name: "OpenAI Codex Agent Skills"
