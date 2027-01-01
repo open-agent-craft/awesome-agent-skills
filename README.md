@@ -161,7 +161,9 @@ Calendar, email, task, note, meeting, and knowledge workflow recipes for agents.
 
 | Skill | Platform | Type | Maturity | Tags |
 |---|---|---|---|---|
+| [ChatPine](https://github.com/qiayanai/chatpine) | Codex / Claude Code | Skill | Experimental | `customer-support`, `faq`, `widget` |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | General Agent Skills | Workflow Framework | Promising | `multi-agent`, `roles`, `workflow`, `automation` |
+| [FormPine](https://github.com/qiayanai/formpine) | Codex / Claude Code | Skill | Experimental | `forms`, `surveys`, `qr-code` |
 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | General Agent Skills / Azure | Workflow Framework | Recommended | `plugins`, `planner`, `enterprise`, `tool-use` |
 
 ## DevOps
@@ -288,13 +290,17 @@ Prompt injection defense, permissions, secret handling, safe file operations, an
 
 - [Anthropic Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) - Official Claude documentation for pre-built and custom Agent Skills across Claude products and the API. Why awesome: Explains the production model for skills, including document skills, custom uploads, and code-execution containers.
 - [Anthropic Skills Repository](https://github.com/anthropics/skills) - Public repository of Agent Skill examples, including document skills and patterns for technical, creative, and enterprise workflows. Why awesome: A real reference library for how complex skills structure SKILL.md, scripts, and supporting assets.
+- [ChatPine](https://github.com/qiayanai/chatpine) - Build a support knowledge base from reviewed documents and test answers before installing a widget. Why awesome: Checks both answer quality and widget installation in one workflow.
 - [Claude Prompt Engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) - Anthropic guidance for writing clear prompts, examples, XML-style structure, chain-of-thought alternatives, and prompt evaluation. Why awesome: Useful for converting broad task requests into durable instruction formats.
+- [FormPine](https://github.com/qiayanai/formpine) - Draft and validate a form, then publish a reviewed revision and retrieve its QR code or embed. Why awesome: A local preview lets the owner review questions without collecting real responses.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 
 ### Codex
 
 - [AGENTS.md](https://agents.md/) - A simple open format for giving coding agents project context, setup commands, conventions, and operational constraints. Why awesome: The most portable project-instruction format for coding agents, easy to version and review.
+- [ChatPine](https://github.com/qiayanai/chatpine) - Build a support knowledge base from reviewed documents and test answers before installing a widget. Why awesome: Checks both answer quality and widget installation in one workflow.
 - [Codex AGENTS.md Guide](https://developers.openai.com/codex/guides/agents-md) - Official Codex guidance for instruction discovery, precedence, global AGENTS.md files, project files, and overrides. Why awesome: Useful when teams need predictable instruction layering across global and project scopes.
+- [FormPine](https://github.com/qiayanai/formpine) - Draft and validate a form, then publish a reviewed revision and retrieve its QR code or embed. Why awesome: A local preview lets the owner review questions without collecting real responses.
 - [Open Agent Skills Standard](https://agentskills.io/home) - Open format for packaging agent capabilities as folders with SKILL.md metadata, instructions, optional scripts, references, and assets. Why awesome: Gives the ecosystem a shared vocabulary for portable agent capabilities instead of one-off prompt files.
 - [OpenAI Codex Agent Skills](https://developers.openai.com/codex/skills) - Official Codex guide for packaging reusable workflows as SKILL.md folders with optional scripts, references, and assets. Why awesome: The clearest starting point for writing Codex-native skills that are discoverable, scoped, and reusable.
 - [OpenAI Codex MCP Guide](https://developers.openai.com/codex/mcp) - Codex documentation for configuring MCP servers and tool access. Why awesome: Shows how MCP fits into Codex workflows without inventing a custom integration layer.
