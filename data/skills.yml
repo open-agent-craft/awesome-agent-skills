@@ -788,3 +788,19 @@ skills:
     output: "Executed multi-agent workflow."
     tools: ["Python"]
     safety_notes: "Avoid role sprawl; enforce output validation and tool permissions."
+
+  - name: "VibeGuard Protocol"
+    url: "https://github.com/adrastean/vibeguard-protocol"
+    description: "Agent Skill for security and production-readiness reviews of web applications."
+    platform: ["Claude Code", "Codex", "General Agent Skills"]
+    category: ["AI Coding", "Safety & Security"]
+    tags: ["web-security", "code-review", "agent-skills", "devsecops"]
+    maturity: "promising"
+    license: "MIT"
+    maintained: true
+    install: "Run npx skills add adrastean/vibeguard-protocol or follow the documented setup for your agent."
+    why_awesome: "Pairs severity-labeled checks with test evidence and an audit report that makes release blockers and manual checks explicit."
+    type: "Agent Skill"
+    input: "A web application repository, changed files, and an audit mode."
+    output: "A severity-labeled review with evidence, proposed fixes, and remaining manual checks."
+    safety_notes: "The optional Node.js scanner is read-only and redacts potential secret values. The skill uses synthetic accounts and isolated services for verification."
