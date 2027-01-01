@@ -1,7 +1,7 @@
 skills:
   - name: "wufei-png skills"
     url: "https://github.com/wufei-png/skills"
-    description: "Small, composable skills for focused decisions, implementation, review, and simplification, with checks suited to each task."
+    description: "A collection of small, composable skills for making decisions, implementing and reviewing changes, and simplifying code, documentation, and tests."
     platform: ["Codex", "Claude Code"]
     category: ["AI Coding", "Productivity"]
     tags: ["code-review", "refactoring", "decision-making", "verification"]
@@ -9,7 +9,7 @@ skills:
     license: "MIT"
     maintained: true
     install: "npx skills@latest add wufei-png/skills"
-    why_awesome: "Combines focused code, documentation, and test cleanup skills, with guidance on preserving behavior and essential coverage."
+    why_awesome: "Use the skills on their own or combine them into workflows, with clear scope and verification for each task."
     type: "Skill Collection"
     input: "A design decision, implementation task, or code change to review or simplify."
     output: "Design guidance, implemented or reviewed changes, and task-appropriate verification."
