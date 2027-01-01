@@ -1,18 +1,18 @@
 skills:
   - name: "wufei-png skills"
     url: "https://github.com/wufei-png/skills"
-    description: "Composable skills for design decisions, code review, Git workflows, and change cleanup, including Codex-specific session recovery."
+    description: "Small, composable skills for focused decisions, implementation, review, and simplification, with checks suited to each task."
     platform: ["Codex", "Claude Code"]
     category: ["AI Coding", "Productivity"]
-    tags: ["code-review", "refactoring", "decision-making", "session-recovery"]
+    tags: ["code-review", "refactoring", "decision-making", "verification"]
     maturity: "promising"
     license: "MIT"
     maintained: true
     install: "npx skills@latest add wufei-png/skills"
     why_awesome: "Combines focused code, documentation, and test cleanup skills, with guidance on preserving behavior and essential coverage."
     type: "Skill Collection"
-    input: "A design decision, code change, Git workflow, or Codex session recovery task."
-    output: "Design guidance, reviewed or simplified changes, Git commits, or Codex session recovery guidance."
+    input: "A design decision, implementation task, or code change to review or simplify."
+    output: "Design guidance, implemented or reviewed changes, and task-appropriate verification."
     tools: ["Codex", "Claude Code"]
     safety_notes: "Review each skill and its permissions; availability varies by host. Some workflows modify files, create commits, or require companion skills and host-specific tools."
     featured: false
